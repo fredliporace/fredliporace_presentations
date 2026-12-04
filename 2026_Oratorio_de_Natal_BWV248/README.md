@@ -2,6 +2,6 @@
 
 Guia para o público, com o texto em alemão, tradução literal em português e notas.
 
-- [guia.pdf](guia.pdf): versão para imprimir (3 páginas A4).
-- [guia.html](guia.html): versão para ler no celular ou no computador.
+- [Bach_BWV_248_Partes_I-III.pdf](Bach_BWV_248_Partes_I-III.pdf): versão para imprimir (3 páginas A4).
+- [index.html](index.html): versão para ler no celular ou no computador.
 - Página online: https://claude.ai/artifact/JfTaLKTjgcsgvjNNfoNtXm
