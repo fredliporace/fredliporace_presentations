@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style></head><body><title>Oratório de Natal BWV 248</title>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style><script data-goatcounter="https://bwv248.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body><title>Oratório de Natal BWV 248</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap">
@@ -54,6 +54,9 @@ h1 span { display: block; font-size: .42em; font-style: italic; font-weight: 600
 .modal-box h2 { margin: 0; font-size: 1.8rem; }
 .modal-box p { font-size: 1.1rem; }
 .modal-ok { font: inherit; font-size: 1.15rem; font-weight: 600; background: var(--accent); color: var(--bg); border: none; border-radius: 999px; padding: .55rem 2.4rem; cursor: pointer; }
+.modal-new-t { font-size: 1rem !important; color: var(--muted); }
+.modal-new { font-size: 1.05rem; font-weight: 600; color: var(--accent); border: 1.5px solid var(--accent); border-radius: 999px; padding: .45rem 1.4rem; text-decoration: none; }
+.modal-new:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
 .modal-ok:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
 body.modal-open { overflow: hidden; }
 h2 { font-family: var(--display); font-weight: 700; font-size: 1.7rem; color: var(--accent); margin: 0 0 .6rem; text-wrap: balance; }
@@ -103,6 +106,7 @@ del.chg { display: none; }
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M3 3l18 18"/></svg>
 <h2 id="aviso-t">Silencie o celular</h2>
 <p>Por favor, silencie o celular durante a apresentação. Se for acompanhar o texto pela tela, use o brilho baixo.</p>
+
 <button class="modal-ok" id="aviso-ok">OK</button>
 </div></div>
 <nav class="bar" aria-label="Navegação">
@@ -113,7 +117,7 @@ del.chg { display: none; }
     <button class="btn" id="b-notes" aria-pressed="true">Notas</button>
   </div>
   <div class="ix" id="ix"><div class="wrap"><div class="ix-part"><a class="ix-pl" href="#parte-1">I</a><a href="#n1" title="Coro">1</a><a href="#n2" title="Recitativo (Evangelista, tenor)">2</a><a href="#n3" title="Recitativo (contralto)">3</a><a href="#n4" title="Ária (contralto)">4</a><a href="#n5" title="Coral">5</a><a href="#n6" title="Recitativo (Evangelista, tenor)">6</a><a href="#n7" title="Coral">7</a><a href="#n8" title="Ária (baixo)">8</a><a href="#n9" title="Coral">9</a></div><div class="ix-part"><a class="ix-pl" href="#parte-2">II</a><a href="#n10" title="Sinfonia (órgão)">10</a><a href="#n11" title="Recitativo (Evangelista, tenor)">11</a><a href="#n12" title="Coral">12</a><a href="#n13" title="Recitativo (Evangelista, tenor; Anjo, soprano)">13</a><a href="#n14" title="Recitativo (baixo)">14</a><a href="#n15" title="Ária (tenor)">15</a><a href="#n16" title="Recitativo (Evangelista, tenor)">16</a><a href="#n17" title="Coral">17</a><a href="#n18" title="Recitativo (baixo)">18</a><a href="#n19" title="Ária (contralto)">19</a><a href="#n20" title="Recitativo (Evangelista, tenor)">20</a><a href="#n21" title="Coro">21</a><a href="#n22" title="Recitativo (baixo)">22</a><a href="#n23" title="Coral">23</a></div><div class="ix-part"><a class="ix-pl" href="#parte-3">III</a><a href="#n24" title="Coro">24</a><a href="#n25" title="Recitativo (Evangelista, tenor)">25</a><a href="#n26" title="Coro">26</a><a href="#n27" title="Recitativo (baixo)">27</a><a href="#n28" title="Coral">28</a><a href="#n29" title="Ária (dueto, soprano e baixo)">29</a><a href="#n30" title="Recitativo (Evangelista, tenor)">30</a><a href="#n31" title="Ária (contralto)">31</a><a href="#n32" title="Recitativo (contralto)">32</a><a href="#n33" title="Coral">33</a><a href="#n34" title="Recitativo (Evangelista, tenor)">34</a><a href="#n35" title="Coral">35</a><a href="#n24-dc" title="Coro">24<small>dc</small></a></div></div></div>
-  <div class="review-banner"><div class="wrap">Modo de revisão: alterações da versão 9 em destaque; texto removido aparece riscado.</div></div>
+  <div class="review-banner"><div class="wrap">Modo de revisão: alterações da versão 10 em destaque; texto removido aparece riscado.</div></div>
 </nav>
 <main class="wrap" id="main">
 <header class="cover">
@@ -251,7 +255,7 @@ del.chg { display: none; }
 <p class="note">Para encerrar a Parte III, o coro de abertura, “Herrscher des Himmels, erhöre das Lallen”, é cantado de novo por inteiro. O texto e a tradução estão no <a class="xref" href="#n24">nº 24</a>, no início da Parte III.</p>
 </div></section>
 </section>
-<footer class="colophon"><p>Textos em alemão: Walter F. Bischof, Bach Cantata Page. Numeração: bach-cantatas.com. Traduções literais para acompanhar o canto, não para serem cantadas. No nº 7, o coral (sopranos) está em <b>negrito</b> e o recitativo do baixo em texto normal; palavras entre [colchetes] não estão no texto em alemão. Versão 9.</p></footer>
+<footer class="colophon"><p>Textos em alemão: Walter F. Bischof, Bach Cantata Page. Numeração: bach-cantatas.com. Traduções literais para acompanhar o canto, não para serem cantadas. No nº 7, o coral (sopranos) está em <b>negrito</b> e o recitativo do baixo em texto normal; palavras entre [colchetes] não estão no texto em alemão. Versão 10.</p></footer>
 </main>
 <script>
 (function () {
